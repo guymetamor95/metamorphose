@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="ja" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="page-title">【C109新作】キュアアルカナシャドウ＆キュアエクレール アクリルスタンド 特設ページ | Metamorphose</title>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-N3CT77V81G"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-N3CT77V81G');
+    </script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700;800&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="img/favicon.ico">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"M PLUS Rounded 1c"', 'sans-serif'],
+                        outfit: ['"Outfit"', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            pink: '#ff7eb6',
+                            purple: '#9f7aea',
+                            lightBg: '#fbf8ff',
+                            darkText: '#332742',
+                            accent: '#ff5388'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background: linear-gradient(135deg, #fce8f3 0%, #eef0ff 50%, #f3e8ff 100%);
+            color: #332742;
+            min-height: 100vh;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.78);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.85);
+            box-shadow: 0 10px 30px rgba(159, 122, 234, 0.08);
+        }
+        .glass-card-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .glass-card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 15px 35px rgba(255, 83, 136, 0.15);
+        }
+        .shimmer-btn {
+            background: linear-gradient(90deg, #ff7eb6, #9f7aea, #ff7eb6);
+            background-size: 200% auto;
+            animation: shimmer 3s infinite;
+        }
+        @keyframes shimmer {
+            0% { background-position: 0% center; }
+            50% { background-position: 100% center; }
+            100% { background-position: 0% center; }
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #ff416c, #8a2387);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        /* アクスタ用 SAMPLE 透かし */
+        .sample-overlay {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            pointer-events: none;
+            user-select: none;
+            z-index: 15;
+            overflow: hidden;
+        }
+        .sample-overlay span {
+            color: rgba(255, 255, 255, 0.82);
+            font-family: "Outfit", sans-serif;
+            font-weight: 800;
+            letter-spacing: 0.18em;
+            transform: rotate(-28deg);
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45), 0 0 2px rgba(0, 0, 0, 0.5);
+            white-space: nowrap;
+        }
+        .sample-overlay-card span {
+            font-size: 1.5rem;
+        }
+        .sample-overlay-modal span {
+            font-size: clamp(2.5rem, 8vw, 5.5rem);
+        }
+        .no-save-img {
+            -webkit-user-drag: none;
+            user-select: none;
+        }
+        .footer {
+            text-align: center;
+            padding: 2rem;
+            border-top: 1px solid rgba(159, 122, 234, 0.18);
+            font-size: 0.8rem;
+            color: #64748b;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-brand-darkText pb-16">
+
+    <!-- Header (Metamorphose 本サイト仕様＋LPナビゲーション) -->
+    <header class="sticky top-0 z-40 w-full glass-card border-b border-pink-100/60 backdrop-blur-md">
+        <div class="max-w-5xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
+            <a href="https://guymetamor95.github.io/metamorphose/index.html" class="flex flex-col group transition" title="Metamorphose TOPへ">
+                <div class="flex items-center gap-2">
+                    <span class="w-2.5 h-2.5 rounded-full bg-pink-500 animate-pulse"></span>
+                    <span class="font-bold text-lg md:text-xl text-gradient tracking-wide font-outfit">Metamorphose Information</span>
+                </div>
+                <span class="text-[10px] text-slate-500 font-medium tracking-wider pl-4 -mt-1 group-hover:text-pink-500 transition">
+                    GUY / 中平凱 Official Site
+                </span>
+            </a>
+
+            <div class="flex items-center gap-2 md:gap-3">
+                <a href="https://guymetamor95.github.io/metamorphose/index.html"
+                   class="text-xs font-bold px-3 py-1.5 rounded-full text-slate-600 hover:text-pink-600 hover:bg-pink-50/80 transition flex items-center gap-1">
+                    <i class="fa-solid fa-arrow-left text-[10px]"></i>
+                    <span class="hidden sm:inline">Metamorphose</span> TOP
+                </a>
+                <a id="header-cta" href="https://metamorphose.booth.pm/" target="_blank" rel="noopener noreferrer"
+                   class="text-xs font-bold px-3.5 py-2 rounded-full bg-gradient-to-r from-pink-500 to-purple-600 text-white shadow-sm hover:shadow-pink-300/50 hover:scale-105 active:scale-95 transition flex items-center gap-1.5">
+                    <i class="fa-solid fa-store"></i>
+                    <span id="header-cta-label">BOOTH<span class="hidden sm:inline">で見る</span></span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto px-4 pt-6 space-y-8">
+
+        <!-- 1. メイン商品セクション（2種横並び＋商品説明） -->
+        <section class="glass-card rounded-3xl p-6 md:p-8 relative overflow-hidden">
+            <div class="absolute -top-12 -left-12 w-48 h-48 bg-pink-300 rounded-full blur-3xl opacity-40 pointer-events-none"></div>
+            <div class="absolute -bottom-12 -right-12 w-48 h-48 bg-purple-300 rounded-full blur-3xl opacity-40 pointer-events-none"></div>
+
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center relative z-10">
+
+                <!-- Product Visuals (2種横並び・SAMPLE透かし＋クリックで拡大モーダル) -->
+                <div class="md:col-span-6 space-y-3">
+                    <div class="grid grid-cols-2 gap-3">
+                        <!-- キュアアルカナシャドウ -->
+                        <button type="button" onclick="openModalByIndex(0)" oncontextmenu="return false;"
+                                class="group relative rounded-2xl overflow-hidden shadow-lg border-4 border-white bg-white/90 p-2 flex flex-col items-center cursor-pointer transition hover:-translate-y-1 hover:shadow-pink-200/70 focus:outline-none focus:ring-2 focus:ring-pink-400 select-none">
+                            <span class="absolute top-2 left-2 bg-purple-600/90 text-white text-[10px] font-bold px-2 py-0.5 rounded-full shadow z-20">10×15cm</span>
+                            <div class="relative w-full aspect-[2/3] flex items-center justify-center overflow-hidden rounded-xl bg-slate-50/70">
+                                <img src="img/cure_arcana_shadow_acsta.png"
+                                     alt="キュアアルカナシャドウ 台座付きアクリルフィギュア"
+                                     draggable="false"
+                                     class="w-full h-full object-contain transition duration-300 group-hover:scale-105 no-save-img">
+                            </div>
+                            <span class="mt-2 text-xs font-extrabold text-slate-700 leading-tight text-center">キュアアルカナシャドウ</span>
+                            <span class="absolute bottom-9 right-2.5 bg-black/50 text-white text-[10px] px-1.5 py-0.5 rounded-full backdrop-blur-sm opacity-0 group-hover:opacity-100 transition z-20">
+                                <i class="fa-solid fa-magnifying-glass-plus"></i>
+                            </span>
+                        </button>
+
+                        <!-- キュアエクレール -->
+                        <button type="button" onclick="openModalByIndex(1)" oncontextmenu="return false;"
+                                class="group relative rounded-2xl overflow-hidden shadow-lg border-4 border-white bg-white/90 p-2 flex flex-col items-center cursor-pointer transition hover:-translate-y-1 hover:shadow-pink-200/70 focus:outline-none focus:ring-2 focus:ring-pink-400 select-none">
+                            <span class="absolute top-2 left-2 bg-pink-500/90 text-white text-[10px] font-bold px-2 py-0.5 rounded-full shadow z-20">10×15cm</span>
+                            <div class="relative w-full aspect-[2/3] flex items-center justify-center overflow-hidden rounded-xl bg-slate-50/70">
+                                <img src="img/cure_eclair_acsta.png"
+                                     alt="キュアエクレール 台座付きアクリルフィギュア"
+                                     draggable="false"
+                                     class="w-full h-full object-contain transition duration-300 group-hover:scale-105 no-save-img">
+                            </div>
+                            <span class="mt-2 text-xs font-extrabold text-slate-700 leading-tight text-center">キュアエクレール</span>
+                            <span class="absolute bottom-9 right-2.5 bg-black/50 text-white text-[10px] px-1.5 py-0.5 rounded-full backdrop-blur-sm opacity-0 group-hover:opacity-100 transition z-20">
+                                <i class="fa-solid fa-magnifying-glass-plus"></i>
+                            </span>
+                        </button>
+                    </div>
+
+                    <p class="text-[11px] text-slate-500 text-center flex items-center justify-center gap-1">
+                        <i class="fa-solid fa-circle-info text-pink-400"></i>
+                        <span>各画像をクリックすると拡大できます。実際の商品とは色味が若干異なる場合があります。</span>
+                    </p>
+                </div>
+
+                <!-- Product Info & Countdown -->
+                <div class="md:col-span-6 space-y-4">
+                    <!-- Dynamic Badges -->
+                    <div id="mode-badges" class="flex flex-wrap gap-2 text-xs font-bold"></div>
+
+                    <!-- Dynamic Title -->
+                    <h1 id="hero-title" class="text-2xl md:text-3xl font-extrabold text-slate-800 leading-snug"></h1>
+
+                    <!-- Dynamic Description -->
+                    <p id="hero-desc" class="text-sm text-slate-600 leading-relaxed"></p>
+
+                    <!-- Price Display -->
+                    <div class="p-4 rounded-2xl bg-white/85 border border-pink-100 flex items-baseline justify-between shadow-inner">
+                        <span id="price-label" class="text-xs font-bold text-slate-500"></span>
+                        <div class="text-right">
+                            <span id="price-value" class="text-3xl font-extrabold text-pink-600 font-outfit"></span>
+                            <span id="price-unit" class="text-xs font-bold text-slate-500 ml-1"></span>
+                        </div>
+                    </div>
+
+                    <!-- Countdown Timer Banner -->
+                    <div id="countdown-box" class="p-4 rounded-2xl bg-gradient-to-r from-purple-600 to-pink-500 text-white shadow-md space-y-2">
+                        <div class="flex justify-between items-center text-xs opacity-95 font-bold">
+                            <span id="cd-heading"><i class="fa-regular fa-calendar-check mr-1"></i> カウントダウン</span>
+                            <span id="cd-sub" class="bg-white/20 px-2 py-0.5 rounded text-[10px]"></span>
+                        </div>
+                        <div class="grid grid-cols-4 gap-2 text-center font-outfit font-bold">
+                            <div class="bg-black/20 rounded-lg p-1.5"><span id="cd-days" class="text-xl">00</span><span class="text-[10px] block opacity-80">DAYS</span></div>
+                            <div class="bg-black/20 rounded-lg p-1.5"><span id="cd-hours" class="text-xl">00</span><span class="text-[10px] block opacity-80">HOURS</span></div>
+                            <div class="bg-black/20 rounded-lg p-1.5"><span id="cd-mins" class="text-xl">00</span><span class="text-[10px] block opacity-80">MINS</span></div>
+                            <div class="bg-black/20 rounded-lg p-1.5"><span id="cd-secs" class="text-xl">00</span><span class="text-[10px] block opacity-80">SECS</span></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 2. 商品詳細・注意事項 (2カラム) -->
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <!-- Product Specifications Table -->
+            <div class="glass-card rounded-3xl p-6 space-y-4">
+                <h2 class="text-lg font-bold flex items-center text-slate-800 border-b border-pink-100 pb-3">
+                    <i class="fa-solid fa-list-check text-pink-500 mr-2"></i> 商品詳細・スペック
+                </h2>
+                <dl id="spec-list" class="space-y-3 text-sm"></dl>
+            </div>
+
+            <!-- Important Notices Box -->
+            <div class="glass-card rounded-3xl p-6 space-y-4 border-l-4 border-l-pink-500">
+                <h2 id="notice-heading" class="text-lg font-bold flex items-center text-slate-800 border-b border-pink-100 pb-3">
+                    <i class="fa-solid fa-circle-exclamation text-pink-500 mr-2"></i> 頒布時の注意事項
+                </h2>
+                <ul id="notice-list" class="space-y-3 text-xs text-slate-600 leading-relaxed"></ul>
+            </div>
+        </section>
+
+        <!-- 3. C109 新刊紹介セクション -->
+        <section class="glass-card glass-card-hover rounded-3xl p-6 md:p-7 relative overflow-hidden">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+                <div class="md:col-span-4 flex justify-center">
+                    <button type="button" onclick="openModalByIndex(2)"
+                            class="group relative w-44 md:w-full max-w-[200px] rounded-xl overflow-hidden shadow-lg border-4 border-white bg-white cursor-pointer focus:outline-none focus:ring-2 focus:ring-purple-400">
+                        <img src="dojin/turi_top_2.jpg"
+                             alt="新刊『東京トップオブリリーランド2』表紙"
+                             class="w-full h-auto object-contain transition duration-300 group-hover:scale-105">
+                        <span class="absolute bottom-2 right-2 bg-black/50 text-white text-[10px] px-1.5 py-0.5 rounded-full backdrop-blur-sm opacity-0 group-hover:opacity-100 transition">
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                        </span>
+                    </button>
+                </div>
+
+                <div class="md:col-span-8 space-y-3">
+                    <div class="flex flex-wrap gap-2 text-[11px] font-bold">
+                        <span class="px-2.5 py-0.5 bg-purple-600 text-white rounded-full">C109 新刊</span>
+                        <span class="px-2.5 py-0.5 bg-red-500 text-white rounded-full">R-18 / 成年向け</span>
+                        <span class="px-2.5 py-0.5 bg-pink-100 text-pink-700 rounded-full">発行日 2026.12.31</span>
+                    </div>
+                    <h2 class="text-xl md:text-2xl font-extrabold text-slate-800">
+                        『東京トップオブリリーランド2』
+                    </h2>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        冬コミ（C109）新刊もあわせて頒布いたします！会場にお越しになれない方は、メロンブックスの予約・通販ページもぜひご利用ください。
+                    </p>
+                    <div class="flex flex-wrap gap-x-4 gap-y-1 text-xs text-slate-500 font-bold">
+                        <span><i class="fa-solid fa-book text-pink-400 mr-1"></i> B5サイズ / 28ページ</span>
+                        <span><i class="fa-solid fa-palette text-purple-400 mr-1"></i> 表紙フルカラー</span>
+                        <span class="text-red-500"><i class="fa-solid fa-triangle-exclamation mr-1"></i> 成年向け（18歳未満購入不可）</span>
+                    </div>
+                    <div class="pt-1 flex flex-wrap gap-3">
+                        <a href="https://www.melonbooks.co.jp/detail/detail.php?product_id=4035785" target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-600 text-white text-sm font-bold shadow hover:shadow-emerald-200 hover:scale-[1.02] transition">
+                            <i class="fa-solid fa-cart-shopping"></i> メロンブックスで予約・確認する
+                        </a>
+                        <a href="dojin.html"
+                           class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/90 border border-slate-200 text-slate-700 text-sm font-bold hover:border-pink-300 hover:text-pink-600 transition">
+                            <i class="fa-solid fa-layer-group"></i> 同人誌一覧を見る
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. 下部メインCTA -->
+        <div class="pt-1">
+            <a id="main-cta" href="https://metamorphose.booth.pm/" target="_blank" rel="noopener noreferrer"
+               class="w-full py-4 px-4 rounded-2xl shimmer-btn text-white font-extrabold text-lg md:text-xl shadow-lg hover:shadow-pink-300/50 transition duration-300 flex items-center justify-center gap-2 text-center">
+                <i id="main-cta-icon" class="fa-solid fa-store"></i>
+                <span id="main-cta-label">BOOTHショップを見る（外部サイト）</span>
+            </a>
+        </div>
+
+    </main>
+
+    <!-- 画像拡大モーダル（枠外クリックで閉じる＋前後ボタン/矢印キーで切替） -->
+    <div id="imageModal" class="fixed inset-0 bg-black/80 z-50 hidden flex items-center justify-center p-4 backdrop-blur-sm select-none" onclick="closeModal()">
+        <div class="relative inline-flex flex-col items-center justify-center max-w-4xl max-h-[90vh] group">
+            <button type="button" onclick="event.stopPropagation(); closeModal();" class="self-end mb-2 text-white text-sm font-bold hover:text-pink-300 transition flex items-center gap-1">
+                <i class="fa-solid fa-xmark text-lg"></i> 閉じる (Esc)
+            </button>
+
+            <div class="relative inline-flex items-center justify-center" onclick="event.stopPropagation();" oncontextmenu="return modalContextMenu();">
+                <img id="modalImage" src="" alt="拡大画像" draggable="false" class="max-w-[90vw] md:max-w-3xl max-h-[78vh] object-contain rounded-lg shadow-2xl bg-white/5 no-save-img" />
+
+                <button type="button" onclick="prevModalImage(event)"
+                        class="absolute left-2 md:-left-14 top-1/2 -translate-y-1/2 w-10 h-10 bg-black/60 hover:bg-black/85 active:scale-95 text-white rounded-full backdrop-blur-sm flex items-center justify-center transition duration-300 z-20 border border-white/30"
+                        title="前の画像へ">
+                    <i class="fa-solid fa-chevron-left text-base"></i>
+                </button>
+                <button type="button" onclick="nextModalImage(event)"
+                        class="absolute right-2 md:-right-14 top-1/2 -translate-y-1/2 w-10 h-10 bg-black/60 hover:bg-black/85 active:scale-95 text-white rounded-full backdrop-blur-sm flex items-center justify-center transition duration-300 z-20 border border-white/30"
+                        title="次の画像へ">
+                    <i class="fa-solid fa-chevron-right text-base"></i>
+                </button>
+            </div>
+            <p id="modalCaption" class="mt-3 text-white text-sm font-bold text-center" onclick="event.stopPropagation();"></p>
+        </div>
+    </div>
+
+    <footer class="footer mt-12">
+        <p>&copy; Metamorphose / GUY &amp; 中平凱 All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        /* =====================================================================
+         * ★ 運用モード切替設定（ここを1行書き換えるだけで表示が切り替わります）
+         *   'event'       : C109 会場頒布（初期設定）
+         *   'booth_stock' : イベント終了後のBOOTH在庫頒布（自宅発送）
+         *   'booth_order' : 在庫切れ時のBOOTH受注生産（BOOTH倉庫発送）
+         * ===================================================================== */
+        const SALE_MODE = 'event';
+
+        // BOOTH商品ページのURLが決まったらここを差し替えてください
+        const BOOTH_SHOP_URL = 'https://metamorphose.booth.pm/';
+        const BOOTH_ITEM_URL = 'https://metamorphose.booth.pm/';
+
+        // 各モードの表示データ
+        const MODE_CONFIG = {
+            event: {
+                pageTitle: '【C109新作】キュアアルカナシャドウ＆キュアエクレール アクリルスタンド 特設ページ | Metamorphose',
+                badges: [
+                    { text: 'C109 新作', icon: 'fa-solid fa-sparkles', cls: 'bg-pink-500 text-white' },
+                    { text: '会場頒布', icon: 'fa-solid fa-location-dot', cls: 'bg-purple-600 text-white' },
+                    { text: 'お一人様各3点まで', icon: 'fa-solid fa-user-check', cls: 'bg-amber-500 text-white' }
+                ],
+                heroTitle: '【C109新作】キュアアルカナシャドウ＆<br class="hidden sm:inline">キュアエクレール アクリルスタンド',
+                heroDesc: 'コミックマーケット109（2026年12月31日・東2ホール テ45a）にて頒布する、台座付きアクリルフィギュア（約100×150mm）2種のご案内です。イベント終了後は、少数をBOOTH（自宅発送）にて頒布予定です。',
+                priceLabel: '会場頒布価格（税込）',
+                priceValue: '¥1,500',
+                priceUnit: '/ 1種',
+                cdHeading: 'C109（3日目）開催カウントダウン',
+                cdSub: '2026/12/31(木・3日目) 10:30 開場予定',
+                cdTarget: '2026-12-31T10:30:00',
+                cdEndedText: 'C109 開催中 / 終了しました',
+                headerCtaLabel: 'BOOTH予定',
+                headerCtaUrl: BOOTH_SHOP_URL,
+                mainCtaLabel: 'BOOTHショップを見る（後日通販予定）',
+                mainCtaIcon: 'fa-solid fa-store',
+                mainCtaUrl: BOOTH_SHOP_URL,
+                specs: [
+                    { label: 'イベント・スペース', value: 'コミックマーケット109（3日目）<br>2026年12月31日(木) 東2ホール テ45a', cls: 'text-purple-700' },
+                    { label: '会場頒布価格', value: '各 1,500円（税込）', cls: 'text-pink-600' },
+                    { label: 'ラインナップ', value: 'キュアアルカナシャドウ / キュアエクレール<br><span class="text-xs font-normal text-slate-500">全2種（各単品・台座付き）</span>' },
+                    { label: 'サイズ', value: '約100mm × 150mm' },
+                    { label: '購入制限', value: 'お一人様 各3点まで', cls: 'text-amber-600' }
+                ],
+                noticeHeading: '会場頒布の注意事項',
+                notices: [
+                    { type: 'warn', text: '多くの方にお届けできるよう、<strong>お一人様 各3点まで</strong>の購入制限を設けさせていただきます。<br>※当日の在庫状況により、制限を変更・解除する場合があります。' },
+                    { type: 'check', text: '本商品は<strong>「台座付きアクリルフィギュア単品」</strong>です。新刊『東京トップオブリリーランド2』等は別売りとなります。' },
+                    { type: 'check', text: 'イベント終了後は、少数を<strong>BOOTH（自宅発送・各1,800円・税込／送料別）</strong>にて頒布予定です（再販・受注生産は未定）。' }
+                ]
+            },
+            booth_stock: {
+                pageTitle: '【BOOTH頒布】キュアアルカナシャドウ＆キュアエクレール アクリルスタンド | Metamorphose',
+                badges: [
+                    { text: 'BOOTH頒布', icon: 'fa-solid fa-store', cls: 'bg-purple-600 text-white' },
+                    { text: '自宅発送', icon: 'fa-solid fa-box', cls: 'bg-pink-500 text-white' },
+                    { text: '数量限定', icon: 'fa-solid fa-fire', cls: 'bg-red-400 text-white' }
+                ],
+                heroTitle: '【BOOTH頒布】キュアアルカナシャドウ＆<br class="hidden sm:inline">キュアエクレール アクリルスタンド',
+                heroDesc: 'C109で頒布した台座付きアクリルフィギュア（約100×150mm）2種のBOOTH通販（自宅発送・少数）です。',
+                priceLabel: '通販価格（税込・送料別）',
+                priceValue: '¥1,800',
+                priceUnit: '/ 1種',
+                cdHeading: 'BOOTH在庫頒布 受付中',
+                cdSub: 'なくなり次第終了',
+                cdTarget: '',
+                cdEndedText: '在庫なくなり次第終了',
+                headerCtaLabel: 'BOOTHで見る',
+                headerCtaUrl: BOOTH_ITEM_URL,
+                mainCtaLabel: 'BOOTH商品ページへ移動する (外部サイト)',
+                mainCtaIcon: 'fa-solid fa-cart-shopping',
+                mainCtaUrl: BOOTH_ITEM_URL,
+                specs: [
+                    { label: '頒布方法', value: 'BOOTH（自宅発送）', cls: 'text-purple-700' },
+                    { label: '価格', value: '各 1,800円（税込・送料別）', cls: 'text-pink-600' },
+                    { label: 'ラインナップ', value: 'キュアアルカナシャドウ / キュアエクレール<br><span class="text-xs font-normal text-slate-500">全2種（各単品・台座付き）</span>' },
+                    { label: 'サイズ', value: '約100mm × 150mm' },
+                    { label: '購入制限', value: 'お一人様 各3点まで', cls: 'text-amber-600' }
+                ],
+                noticeHeading: 'ご注文時の注意事項',
+                notices: [
+                    { type: 'check', text: 'イベント後の通販分は<strong>自宅発送</strong>となります。ご注文確定後、順次発送いたします。' },
+                    { type: 'check', text: '本商品は<strong>「台座付きアクリルフィギュア単品」</strong>です。同人誌・撮影用小物は付属しません。' },
+                    { type: 'warn', text: '少数のため、在庫がなくなり次第終了となります（再販・受注生産は未定です）。' }
+                ]
+            },
+            booth_order: {
+                pageTitle: '【受注生産】キュアアルカナシャドウ＆キュアエクレール アクリルスタンド | Metamorphose',
+                badges: [
+                    { text: '受注生産', icon: 'fa-solid fa-rotate', cls: 'bg-pink-500 text-white' },
+                    { text: '期間限定', icon: 'fa-regular fa-clock', cls: 'bg-purple-600 text-white' },
+                    { text: 'BOOTH倉庫連携', icon: 'fa-solid fa-truck-fast', cls: 'bg-red-400 text-white' }
+                ],
+                heroTitle: '【受注生産】キュアアルカナシャドウ＆<br class="hidden sm:inline">キュアエクレール アクリルスタンド',
+                heroDesc: 'イベント・在庫頒布でご好評いただいたアクリルスタンド2種の期間限定・受注予約ページです！お時間を頂戴しますが、期間内にお申し込みいただければ確実にお手元に届きます。',
+                priceLabel: '販売価格（税込・送料別）',
+                priceValue: '¥1,800',
+                priceUnit: '/ 1種',
+                cdHeading: '受注受付カウントダウン',
+                cdSub: '予約締切まで',
+                cdTarget: '', // 例: '2027-01-31T23:59:59'
+                cdEndedText: '受注締切日時は決定次第更新します',
+                headerCtaLabel: 'BOOTHで見る',
+                headerCtaUrl: BOOTH_ITEM_URL,
+                mainCtaLabel: 'BOOTH予約ページへ移動する (外部サイト)',
+                mainCtaIcon: 'fa-solid fa-cart-shopping',
+                mainCtaUrl: BOOTH_ITEM_URL,
+                specs: [
+                    { label: '受付期間', value: '決定次第、こちらに掲載します', cls: 'text-purple-700' },
+                    { label: '価格', value: '各 1,800円（税込・送料別）', cls: 'text-pink-600' },
+                    { label: 'ラインナップ', value: 'キュアアルカナシャドウ / キュアエクレール<br><span class="text-xs font-normal text-slate-500">全2種（各単品・台座付き）</span>' },
+                    { label: 'サイズ', value: '約100mm × 150mm' },
+                    { label: '発送予定時期', value: '締切より約1ヶ月前後<br><span class="text-xs font-normal text-slate-500">（確定次第更新）</span>' },
+                    { label: '発送方法', value: 'BOOTH倉庫より順次発送<br><span class="text-xs font-normal text-slate-500">（あんしんBOOTHパック等）</span>' }
+                ],
+                noticeHeading: 'ご注文時の注意事項',
+                notices: [
+                    { type: 'check', text: '<strong>完全受注生産</strong>のため、お届けまで約1ヶ月程度のお時間をいただきます。あらかじめご了承ください。' },
+                    { type: 'warn', text: '製造の都合上、最小催行個数に満たない場合は、やむを得ず製造中止・キャンセル（全額ご返金）となる場合がございます。' },
+                    { type: 'check', text: '本商品はBOOTH倉庫からの<strong>単体発送</strong>となります（他の商品との同梱発送はできません）。※同アクスタの複数購入は同梱可能です。' },
+                    { type: 'check', text: '本商品は<strong>「台座付きアクリルフィギュア単品」</strong>です。同人誌・撮影用小物は付属しません。' }
+                ]
+            }
+        };
+
+        // 拡大モーダル対象画像リスト（isSample: true の画像のみ SAMPLE 透かしを表示）
+        const MODAL_IMAGES = [
+            { src: 'img/cure_arcana_shadow_acsta.png', caption: 'キュアアルカナシャドウ 台座付きアクリルフィギュア（約100×150mm）', isSample: true },
+            { src: 'img/cure_eclair_acsta.png', caption: 'キュアエクレール 台座付きアクリルフィギュア（約100×150mm）', isSample: true },
+            { src: 'dojin/turi_top_2.jpg', caption: 'C109新刊『東京トップオブリリーランド2』（B5 / 28P / 表紙フルカラー）', isSample: false }
+        ];
+
+        let currentModalIndex = 0;
+        let countdownTimer = null;
+
+        function applyMode(modeKey) {
+            const cfg = MODE_CONFIG[modeKey] || MODE_CONFIG.event;
+            document.title = cfg.pageTitle;
+
+            // Badges
+            document.getElementById('mode-badges').innerHTML = cfg.badges.map(b =>
+                `<span class="px-3 py-1 rounded-full shadow-sm ${b.cls}"><i class="${b.icon} mr-1"></i>${b.text}</span>`
+            ).join('');
+
+            // Hero text & price
+            document.getElementById('hero-title').innerHTML = cfg.heroTitle;
+            document.getElementById('hero-desc').textContent = cfg.heroDesc;
+            document.getElementById('price-label').textContent = cfg.priceLabel;
+            document.getElementById('price-value').textContent = cfg.priceValue;
+            document.getElementById('price-unit').textContent = cfg.priceUnit;
+
+            // CTAs
+            document.getElementById('header-cta').href = cfg.headerCtaUrl;
+            document.getElementById('header-cta-label').innerHTML = cfg.headerCtaLabel;
+            document.getElementById('main-cta').href = cfg.mainCtaUrl;
+            document.getElementById('main-cta-icon').className = cfg.mainCtaIcon;
+            document.getElementById('main-cta-label').textContent = cfg.mainCtaLabel;
+
+            // Specs
+            document.getElementById('spec-list').innerHTML = cfg.specs.map((row, idx) => `
+                <div class="flex justify-between gap-4 ${idx < cfg.specs.length - 1 ? 'pb-2 border-b border-slate-100' : ''}">
+                    <dt class="text-slate-500 font-medium shrink-0">${row.label}</dt>
+                    <dd class="font-bold text-right ${row.cls || 'text-slate-700'}">${row.value}</dd>
+                </div>
+            `).join('');
+
+            // Notices
+            document.getElementById('notice-heading').innerHTML = `<i class="fa-solid fa-circle-exclamation text-pink-500 mr-2"></i> ${cfg.noticeHeading}`;
+            document.getElementById('notice-list').innerHTML = cfg.notices.map(n => {
+                if (n.type === 'warn') {
+                    return `
+                        <li class="flex items-start bg-pink-50/80 p-2.5 rounded-xl border border-pink-100 text-pink-900 font-medium">
+                            <i class="fa-solid fa-triangle-exclamation text-pink-500 mt-0.5 mr-2 shrink-0"></i>
+                            <span>${n.text}</span>
+                        </li>`;
+                }
+                return `
+                    <li class="flex items-start">
+                        <i class="fa-solid fa-check text-pink-500 mt-0.5 mr-2 shrink-0"></i>
+                        <span>${n.text}</span>
+                    </li>`;
+            }).join('');
+
+            // Countdown
+            setupCountdown(cfg);
+        }
+
+        function setupCountdown(cfg) {
+            if (countdownTimer) clearInterval(countdownTimer);
+            document.getElementById('cd-heading').innerHTML = `<i class="fa-regular fa-calendar-check mr-1"></i> ${cfg.cdHeading}`;
+            document.getElementById('cd-sub').textContent = cfg.cdSub;
+
+            if (!cfg.cdTarget) {
+                document.getElementById('cd-days').innerText = '--';
+                document.getElementById('cd-hours').innerText = '--';
+                document.getElementById('cd-mins').innerText = '--';
+                document.getElementById('cd-secs').innerText = '--';
+                if (cfg.cdEndedText) document.getElementById('cd-sub').textContent = cfg.cdEndedText;
+                return;
+            }
+
+            const targetTime = new Date(cfg.cdTarget).getTime();
+            function tick() {
+                const diff = targetTime - Date.now();
+                if (diff <= 0) {
+                    document.getElementById('cd-days').innerText = '00';
+                    document.getElementById('cd-hours').innerText = '00';
+                    document.getElementById('cd-mins').innerText = '00';
+                    document.getElementById('cd-secs').innerText = '00';
+                    document.getElementById('cd-sub').textContent = cfg.cdEndedText;
+                    if (countdownTimer) clearInterval(countdownTimer);
+                    return;
+                }
+                const d = Math.floor(diff / (1000 * 60 * 60 * 24));
+                const h = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const m = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+                const s = Math.floor((diff % (1000 * 60)) / 1000);
+                document.getElementById('cd-days').innerText = String(d).padStart(2, '0');
+                document.getElementById('cd-hours').innerText = String(h).padStart(2, '0');
+                document.getElementById('cd-mins').innerText = String(m).padStart(2, '0');
+                document.getElementById('cd-secs').innerText = String(s).padStart(2, '0');
+            }
+            tick();
+            countdownTimer = setInterval(tick, 1000);
+        }
+
+        function updateModalImage() {
+            const item = MODAL_IMAGES[currentModalIndex];
+            document.getElementById('modalImage').src = item.src;
+            document.getElementById('modalImage').alt = item.caption;
+            document.getElementById('modalCaption').textContent = item.caption;
+        }
+
+        function modalContextMenu() {
+            return !MODAL_IMAGES[currentModalIndex].isSample;
+        }
+
+        function openModalByIndex(index) {
+            currentModalIndex = (index + MODAL_IMAGES.length) % MODAL_IMAGES.length;
+            updateModalImage();
+            document.getElementById('imageModal').classList.remove('hidden');
+        }
+
+        function closeModal() {
+            document.getElementById('imageModal').classList.add('hidden');
+        }
+
+        function nextModalImage(event) {
+            if (event) event.stopPropagation();
+            currentModalIndex = (currentModalIndex + 1) % MODAL_IMAGES.length;
+            updateModalImage();
+        }
+
+        function prevModalImage(event) {
+            if (event) event.stopPropagation();
+            currentModalIndex = (currentModalIndex - 1 + MODAL_IMAGES.length) % MODAL_IMAGES.length;
+            updateModalImage();
+        }
+
+        document.addEventListener('keydown', (e) => {
+            const modal = document.getElementById('imageModal');
+            if (modal.classList.contains('hidden')) return;
+            if (e.key === 'Escape') closeModal();
+            if (e.key === 'ArrowRight') nextModalImage();
+            if (e.key === 'ArrowLeft') prevModalImage();
+        });
+
+        window.addEventListener('DOMContentLoaded', () => {
+            applyMode(SALE_MODE);
+        });
+    </script>
+</body>
+</html>

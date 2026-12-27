@@ -286,6 +286,30 @@ a {
   transform: scale(1.03); /* ホバー時にうっすら拡大 */
 }
 
+/* アクスタ用ピックアップ：アルカナシャドウ⇔エクレールの顔フォーカス切替 */
+.pickup-image img.pickup-img-pan {
+  object-position: center 10%;
+  animation: acstaPanFocus 10s ease-in-out infinite;
+}
+
+@keyframes acstaPanFocus {
+  0%, 35% {
+    object-position: center 10%; /* キュアアルカナシャドウの顔 */
+  }
+  50%, 85% {
+    object-position: center 32%; /* キュアエクレールの顔 */
+  }
+  100% {
+    object-position: center 10%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pickup-image img.pickup-img-pan {
+    animation: none;
+  }
+}
+
 .badge-new {
   position: absolute;
   top: 1rem;
