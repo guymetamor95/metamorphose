@@ -16,7 +16,7 @@
       </script>
 
   <link rel="shortcut icon" href="img/favicon.ico">
-  <link rel="stylesheet" href="metamorphose_style.css">
+  <link rel="stylesheet" href="metamorphose_style.css?v=20261228">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
@@ -60,18 +60,48 @@
         <div class="event-badge">NEXT EVENT</div>
         <h3 class="event-name">コミックマーケット 109</h3>
         <ul class="event-details">
-          <li><i class="fa-regular fa-calendar"></i> 2026年12月31日(木)</li>
+          <li><i class="fa-regular fa-calendar"></i> 2026年12月31日(木) 10:30〜16:00</li>
           <li><i class="fa-solid fa-location-dot"></i> 東京ビッグサイト 3日目(木曜日) 東地区 東2ホール テ-45a</li>
           <li><i class="fa-solid fa-tag"></i> サークル名：Metamorphose（めたもるふぉーぜ）</li>
         </ul>
-        <p class="event-memo">新刊『東京トップオブリリーランド2』（B5 / 28P）ほかを頒布予定です。<br>お品書きは決定次第 『X（旧Twitter）』および<br>当サイトにてお知らせします。</p>
-        
-        <!-- ★お品書き画像を追加する場合は下のコメントを外して src を指定 -->
-        <!--
-        <div class="event-image">
-          <img src="img/c109_menu.jpg" alt="コミックマーケット109 お品書き">
+        <div class="event-memo">
+          <p><strong>【新刊】</strong>『東京トップオブリリーランド2』（B5 / 28P / 成年向け）500円</p>
+          <p><strong>【新作】</strong>『キュアアルカナシャドウ』＆『キュアエクレール』アクリルスタンド 各1,500円（※お一人様 各3点まで）</p>
+          <p><strong>【既刊】</strong>『東京トップオブリリーランド1』500円／『東京サキュバス』①②⑥⑦ 各500円・③④⑤ 各700円</p>
+          <p style="margin-top: 0.45rem;">※お探しの物が卓上に無い場合はお気軽に声を掛けてください。</p>
+          <div class="event-links">
+            <a href="tokyotopofliliy_Acsta_info_2.html" class="btn-shop booth"><i class="fa-solid fa-star"></i> アクスタ特設ページ</a>
+            <a href="https://www.melonbooks.co.jp/detail/detail.php?product_id=4035785" target="_blank" class="btn-shop melon"><i class="fa-solid fa-book"></i> メロンブックス予約</a>
+          </div>
         </div>
-        -->
+
+        <div class="event-media-grid">
+          <div class="event-media-item event-lightbox-trigger"
+               data-title="C109 お品書き"
+               data-author="コミックマーケット109 / 東2ホール テ-45a"
+               data-meta="2026年12月31日(木) 10:30〜16:00 / Metamorphose（めたもるふぉーぜ）"
+               data-img="img/c109_menu.jpg"
+               data-desc="新刊『東京トップオブリリーランド2』（500円）、新作アクリルスタンド2種（各1,500円・お一人様各3点まで）、既刊『東京トップオブリリーランド1』（500円）・『東京サキュバス』①②⑥⑦（各500円）／③④⑤（各700円）。">
+            <div class="event-media-label">
+              <span><i class="fa-solid fa-list-ul"></i> お品書き</span>
+              <span class="event-media-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> クリックで拡大</span>
+            </div>
+            <img src="img/c109_menu.jpg" alt="コミックマーケット109 お品書き">
+          </div>
+
+          <div class="event-media-item event-lightbox-trigger"
+               data-title="C109 会場配置図（東2ホール テ-45a）"
+               data-author="コミックマーケット109 / 3日目"
+               data-meta="2026年12月31日(木) 10:30〜16:00 / 東京ビッグサイト 東2ホール"
+               data-img="img/c109_map.jpg"
+               data-desc="サークル名：めたもるふぉーぜ（GUY / @guy_n）。東2ホール テ-45a にてお待ちしております。">
+            <div class="event-media-label">
+              <span><i class="fa-solid fa-map-location-dot"></i> 会場配置図</span>
+              <span class="event-media-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> クリックで拡大</span>
+            </div>
+            <img src="img/c109_map.jpg" alt="コミックマーケット109 会場配置図 東2ホール テ-45a">
+          </div>
+        </div>
       </div>
     </section>
     
@@ -1217,6 +1247,25 @@
 
     </div>
   </dialog>
+  <!-- イベント画像専用 全画面ライトボックス -->
+  <dialog id="event-lightbox" class="event-lightbox">
+    <div class="event-lightbox-inner">
+      <button id="event-lb-close" class="event-lightbox-close" aria-label="閉じる">&times;</button>
+      <button id="event-lb-prev" class="event-lightbox-nav prev" aria-label="前の画像へ">
+        <i class="fa-solid fa-chevron-left"></i>
+      </button>
+      <img id="event-lb-img" class="event-lightbox-img" src="" alt="">
+      <button id="event-lb-next" class="event-lightbox-nav next" aria-label="次の画像へ">
+        <i class="fa-solid fa-chevron-right"></i>
+      </button>
+      <div class="event-lightbox-bar">
+        <span id="event-lb-caption"></span>
+        <a id="event-lb-full" href="" target="_blank" rel="noopener" class="event-lightbox-full">
+          <i class="fa-solid fa-up-right-from-square"></i> 原寸で開く
+        </a>
+      </div>
+    </div>
+  </dialog>
 
   <!-- モーダル動作用JavaScript -->
 <script>
@@ -1404,5 +1453,70 @@
       resetZoom();
       originalUpdateContent(index);
     };
+    /* イベント画像専用 全画面ライトボックス */
+    const eventLb = document.getElementById('event-lightbox');
+    const eventLbImg = document.getElementById('event-lb-img');
+    const eventLbCaption = document.getElementById('event-lb-caption');
+    const eventLbFull = document.getElementById('event-lb-full');
+    const eventLbClose = document.getElementById('event-lb-close');
+    const eventLbPrev = document.getElementById('event-lb-prev');
+    const eventLbNext = document.getElementById('event-lb-next');
+    const eventLbTriggers = Array.from(document.querySelectorAll('.event-lightbox-trigger'));
+    let eventLbIndex = -1;
+
+    function updateEventLightbox(index) {
+      if (index < 0 || index >= eventLbTriggers.length) return;
+      eventLbIndex = index;
+      const el = eventLbTriggers[index];
+      const src = el.dataset.img || '';
+      eventLbImg.src = src;
+      eventLbImg.alt = el.dataset.caption || '';
+      eventLbCaption.textContent = el.dataset.caption || '';
+      eventLbFull.href = src;
+      eventLbPrev.style.display = eventLbTriggers.length > 1 ? 'flex' : 'none';
+      eventLbNext.style.display = eventLbTriggers.length > 1 ? 'flex' : 'none';
+    }
+
+    function openEventLightbox(index) {
+      updateEventLightbox(index);
+      if (typeof eventLb.showModal === 'function') {
+        eventLb.showModal();
+      } else {
+        eventLb.setAttribute('open', 'true');
+      }
+      document.body.classList.add('no-scroll');
+    }
+
+    function closeEventLightbox() {
+      eventLb.close();
+      document.body.classList.remove('no-scroll');
+    }
+
+    eventLbTriggers.forEach((el, idx) => {
+      el.addEventListener('click', () => openEventLightbox(idx));
+    });
+
+    eventLbClose.addEventListener('click', closeEventLightbox);
+    eventLbPrev.addEventListener('click', (e) => {
+      e.stopPropagation();
+      updateEventLightbox((eventLbIndex - 1 + eventLbTriggers.length) % eventLbTriggers.length);
+    });
+    eventLbNext.addEventListener('click', (e) => {
+      e.stopPropagation();
+      updateEventLightbox((eventLbIndex + 1) % eventLbTriggers.length);
+    });
+
+    eventLb.addEventListener('click', (e) => {
+      if (e.target === eventLb || e.target.classList.contains('event-lightbox-inner')) {
+        closeEventLightbox();
+      }
+    });
+
+    window.addEventListener('keydown', (e) => {
+      if (!eventLb.open) return;
+      if (e.key === 'Escape') closeEventLightbox();
+      if (e.key === 'ArrowLeft') updateEventLightbox((eventLbIndex - 1 + eventLbTriggers.length) % eventLbTriggers.length);
+      if (e.key === 'ArrowRight') updateEventLightbox((eventLbIndex + 1) % eventLbTriggers.length);
+    });
   </script>
 </html>
