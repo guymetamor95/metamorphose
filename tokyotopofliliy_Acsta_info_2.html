@@ -253,7 +253,109 @@
             </div>
         </section>
 
-        <!-- 3. C109 新刊紹介セクション -->
+        <!-- 3. BOOTH自宅発送通販のご案内 -->
+        <section class="glass-card rounded-3xl p-6 md:p-7 space-y-5 relative overflow-hidden">
+            <div class="absolute -top-10 -right-10 w-36 h-36 bg-purple-200 rounded-full blur-3xl opacity-45 pointer-events-none"></div>
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-pink-100 pb-3 relative z-10">
+                <h2 class="text-lg md:text-xl font-extrabold flex items-center text-slate-800">
+                    <i class="fa-solid fa-box-open text-purple-600 mr-2"></i> BOOTH自宅発送通販のご案内
+                </h2>
+                <span class="px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-[11px] font-bold">
+                    開始時期未定・2段階頒布予定
+                </span>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 relative z-10">
+                <!-- STEP 1: 先行頒布 -->
+                <div class="rounded-2xl bg-white/90 border-2 border-pink-200 p-4 md:p-5 shadow-sm space-y-2.5">
+                    <div class="flex items-center justify-between gap-2">
+                        <span class="px-2.5 py-0.5 rounded-full bg-pink-500 text-white text-[11px] font-bold font-outfit tracking-wide">STEP 1</span>
+                        <span class="text-[11px] font-bold text-pink-600"><i class="fa-solid fa-bolt mr-1"></i> 先行頒布</span>
+                    </div>
+                    <h3 class="text-base font-extrabold text-slate-800">2種セット（アルカナ＆エクレール）</h3>
+                    <div class="flex flex-wrap gap-2 text-xs font-bold">
+                        <span class="px-2.5 py-1 rounded-lg bg-pink-50 text-pink-700 border border-pink-100">限定 10個</span>
+                        <span class="px-2.5 py-1 rounded-lg bg-amber-50 text-amber-700 border border-amber-100">お一人様 1点まで（1限）</span>
+                    </div>
+                    <p class="text-xs text-slate-600 leading-relaxed">
+                        まずはキュアアルカナシャドウ＆キュアエクレールの2種セットを、BOOTH自宅発送にて先行頒布いたします。
+                    </p>
+                </div>
+
+                <!-- STEP 2: 単品追加 -->
+                <div class="rounded-2xl bg-white/90 border-2 border-purple-200 p-4 md:p-5 shadow-sm space-y-2.5">
+                    <div class="flex items-center justify-between gap-2">
+                        <span class="px-2.5 py-0.5 rounded-full bg-purple-600 text-white text-[11px] font-bold font-outfit tracking-wide">STEP 2</span>
+                        <span class="text-[11px] font-bold text-purple-600"><i class="fa-solid fa-clock mr-1"></i> 完売後または後日追加</span>
+                    </div>
+                    <h3 class="text-base font-extrabold text-slate-800">各キャラクター単品</h3>
+                    <ul class="space-y-1.5 text-xs font-bold text-slate-700">
+                        <li class="flex items-center justify-between gap-2 bg-purple-50/80 px-3 py-1.5 rounded-lg border border-purple-100">
+                            <span>キュアアルカナシャドウ</span>
+                            <span class="text-amber-700 whitespace-nowrap">お一人様 1点まで（1限）</span>
+                        </li>
+                        <li class="flex items-center justify-between gap-2 bg-pink-50/80 px-3 py-1.5 rounded-lg border border-pink-100">
+                            <span>キュアエクレール</span>
+                            <span class="text-emerald-700 whitespace-nowrap">購入制限なし（無制限）</span>
+                        </li>
+                    </ul>
+                    <p class="text-xs text-slate-600 leading-relaxed">
+                        2種セットの完売後、または後日に単品ページを追加いたします。
+                    </p>
+                </div>
+            </div>
+
+            <p class="text-[11px] text-slate-500 flex items-start gap-1.5 relative z-10">
+                <i class="fa-solid fa-circle-info text-purple-400 mt-0.5 shrink-0"></i>
+                <span>BOOTH通販分はすべて自宅発送（送料別）となります。頒布開始時期は未定です。決まり次第、本ページおよびBOOTHショップページ等でお知らせいたします。</span>
+            </p>
+        </section>
+
+        <!-- 4. ポスター・イメージギャラリー -->
+        <section class="glass-card rounded-3xl p-6 md:p-7 space-y-4">
+            <h2 class="text-lg font-bold flex items-center text-slate-800 border-b border-pink-100 pb-3">
+                <i class="fa-regular fa-images text-pink-500 mr-2"></i> ポスター・イメージギャラリー
+            </h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <!-- poster_acrylicstand_pop.png -->
+                <button type="button" onclick="openModalByIndex(3)" oncontextmenu="return false;"
+                        class="group relative rounded-2xl overflow-hidden shadow-lg border-4 border-white bg-white/90 p-2 flex flex-col items-center cursor-pointer transition hover:-translate-y-1 hover:shadow-pink-200/70 focus:outline-none focus:ring-2 focus:ring-pink-400 select-none">
+                    <div class="relative w-full aspect-[3/4] flex items-center justify-center overflow-hidden rounded-xl bg-slate-50/70">
+                        <img src="img/poster_acrylicstand_pop.png"
+                             alt="アクリルスタンド ポスタービジュアル"
+                             draggable="false"
+                             loading="lazy"
+                             class="w-full h-full object-contain transition duration-300 group-hover:scale-105 no-save-img">
+                    </div>
+                    <span class="mt-2 text-xs font-extrabold text-slate-700 leading-tight text-center">ポスタービジュアル</span>
+                    <span class="absolute bottom-9 right-3 bg-black/50 text-white text-[10px] px-1.5 py-0.5 rounded-full backdrop-blur-sm opacity-0 group-hover:opacity-100 transition z-20">
+                        <i class="fa-solid fa-magnifying-glass-plus"></i>
+                    </span>
+                </button>
+
+                <!-- 20260920_1839db53_s.jpg -->
+                <button type="button" onclick="openModalByIndex(4)" oncontextmenu="return false;"
+                        class="group relative rounded-2xl overflow-hidden shadow-lg border-4 border-white bg-white/90 p-2 flex flex-col items-center cursor-pointer transition hover:-translate-y-1 hover:shadow-pink-200/70 focus:outline-none focus:ring-2 focus:ring-pink-400 select-none">
+                    <div class="relative w-full aspect-[3/4] flex items-center justify-center overflow-hidden rounded-xl bg-slate-50/70">
+                        <img src="img/20260920_1839db53_s.jpg"
+                             alt="アクリルスタンド イメージビジュアル"
+                             draggable="false"
+                             loading="lazy"
+                             class="w-full h-full object-contain transition duration-300 group-hover:scale-105 no-save-img">
+                    </div>
+                    <span class="mt-2 text-xs font-extrabold text-slate-700 leading-tight text-center">アクリルスタンド イメージ</span>
+                    <span class="absolute bottom-9 right-3 bg-black/50 text-white text-[10px] px-1.5 py-0.5 rounded-full backdrop-blur-sm opacity-0 group-hover:opacity-100 transition z-20">
+                        <i class="fa-solid fa-magnifying-glass-plus"></i>
+                    </span>
+                </button>
+            </div>
+            <p class="text-[11px] text-slate-500 text-center flex items-center justify-center gap-1">
+                <i class="fa-solid fa-magnifying-glass-plus text-pink-400"></i>
+                <span>各画像をクリックするとモーダルで拡大表示できます（左右キー・ボタンで切替可能）。</span>
+            </p>
+        </section>
+
+        <!-- 5. C109 新刊紹介セクション -->
         <section class="glass-card glass-card-hover rounded-3xl p-6 md:p-7 relative overflow-hidden">
             <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
                 <div class="md:col-span-4 flex justify-center">
@@ -299,7 +401,7 @@
             </div>
         </section>
 
-        <!-- 4. 下部メインCTA -->
+        <!-- 6. 下部メインCTA -->
         <div class="pt-1">
             <a id="main-cta" href="https://metamorphose.booth.pm/" target="_blank" rel="noopener noreferrer"
                class="w-full py-4 px-4 rounded-2xl shimmer-btn text-white font-extrabold text-lg md:text-xl shadow-lg hover:shadow-pink-300/50 transition duration-300 flex items-center justify-center gap-2 text-center">
@@ -310,7 +412,7 @@
 
     </main>
 
-    <!-- 画像拡大モーダル（枠外クリックで閉じる＋前後ボタン/矢印キーで切替） -->
+    <!-- 画像拡大モーダル（枠外クリックで閉じる＋前後ボタン/矢印キー/スワイプで切替） -->
     <div id="imageModal" class="fixed inset-0 bg-black/80 z-50 hidden flex items-center justify-center p-4 backdrop-blur-sm select-none" onclick="closeModal()">
         <div class="relative inline-flex flex-col items-center justify-center max-w-4xl max-h-[90vh] group">
             <button type="button" onclick="event.stopPropagation(); closeModal();" class="self-end mb-2 text-white text-sm font-bold hover:text-pink-300 transition flex items-center gap-1">
@@ -318,7 +420,7 @@
             </button>
 
             <div class="relative inline-flex items-center justify-center" onclick="event.stopPropagation();" oncontextmenu="return modalContextMenu();">
-                <img id="modalImage" src="" alt="拡大画像" draggable="false" class="max-w-[90vw] md:max-w-3xl max-h-[78vh] object-contain rounded-lg shadow-2xl bg-white/5 no-save-img" />
+                <img id="modalImage" src="" alt="拡大画像" draggable="false" style="touch-action: pan-y pinch-zoom;" class="max-w-[90vw] md:max-w-3xl max-h-[78vh] object-contain rounded-lg shadow-2xl bg-white/5 no-save-img" />
 
                 <button type="button" onclick="prevModalImage(event)"
                         class="absolute left-2 md:-left-14 top-1/2 -translate-y-1/2 w-10 h-10 bg-black/60 hover:bg-black/85 active:scale-95 text-white rounded-full backdrop-blur-sm flex items-center justify-center transition duration-300 z-20 border border-white/30"
@@ -332,6 +434,7 @@
                 </button>
             </div>
             <p id="modalCaption" class="mt-3 text-white text-sm font-bold text-center" onclick="event.stopPropagation();"></p>
+            <p class="mt-1 text-[11px] text-white/70 sm:hidden" onclick="event.stopPropagation();">左右にスワイプで画像を切替</p>
         </div>
     </div>
 
@@ -346,7 +449,7 @@
          *   'booth_stock' : イベント終了後のBOOTH在庫頒布（自宅発送）
          *   'booth_order' : 在庫切れ時のBOOTH受注生産（BOOTH倉庫発送）
          * ===================================================================== */
-        const SALE_MODE = 'event';
+        const SALE_MODE = 'booth_stock';
 
         // BOOTH商品ページのURLが決まったらここを差し替えてください
         const BOOTH_SHOP_URL = 'https://metamorphose.booth.pm/';
@@ -362,7 +465,7 @@
                     { text: 'お一人様各3点まで', icon: 'fa-solid fa-user-check', cls: 'bg-amber-500 text-white' }
                 ],
                 heroTitle: '【C109新作】キュアアルカナシャドウ＆<br class="hidden sm:inline">キュアエクレール アクリルスタンド',
-                heroDesc: 'コミックマーケット109（2026年12月31日・東2ホール テ45a）にて頒布する、台座付きアクリルフィギュア（約100×150mm）2種のご案内です。イベント終了後は、少数をBOOTH（自宅発送）にて頒布予定です。',
+                heroDesc: 'コミックマーケット109（2026年12月31日・東2ホール テ45a）にて頒布した、台座付きアクリルフィギュア（約100×150mm）2種のご案内です。イベント終了後は、BOOTH（自宅発送）にて頒布いたします。',
                 priceLabel: '会場頒布価格',
                 priceValue: '¥1,500',
                 priceUnit: '/ 1種',
@@ -386,42 +489,44 @@
                 notices: [
                     { type: 'warn', text: '多くの方にお届けできるよう、<strong>お一人様 各3点まで</strong>の購入制限を設けさせていただきます。<br>※当日の在庫状況により、制限を変更・解除する場合があります。' },
                     { type: 'check', text: '本商品は<strong>「台座付きアクリルフィギュア単品」</strong>です。新刊『東京トップオブリリーランド2』等は別売りとなります。' },
-                    { type: 'check', text: 'イベント終了後は、少数を<strong>BOOTH（自宅発送・各1,800円／送料別）</strong>にて頒布予定です（再販・受注生産は未定）。' }
+                    { type: 'check', text: 'イベント終了後は、<strong>BOOTH（自宅発送）</strong>にて<strong>2種セット（10個限定・お一人様1点まで）</strong>を先行頒布予定です。完売後または後日、単品（<strong>アルカナ：お一人様1点まで／エクレール：無制限</strong>）を追加予定です（各1,800円／送料別・再販未定）。' }
                 ]
             },
             booth_stock: {
-                pageTitle: '【BOOTH頒布】キュアアルカナシャドウ＆キュアエクレール アクリルスタンド | Metamorphose',
+                pageTitle: '【BOOTH頒布予定】キュアアルカナシャドウ＆キュアエクレール アクリルスタンド | Metamorphose',
                 badges: [
-                    { text: 'BOOTH頒布', icon: 'fa-solid fa-store', cls: 'bg-purple-600 text-white' },
+                    { text: 'BOOTH頒布予定', icon: 'fa-solid fa-store', cls: 'bg-purple-600 text-white' },
                     { text: '自宅発送', icon: 'fa-solid fa-box', cls: 'bg-pink-500 text-white' },
-                    { text: '数量限定', icon: 'fa-solid fa-fire', cls: 'bg-red-400 text-white' }
+                    { text: '開始時期未定', icon: 'fa-regular fa-clock', cls: 'bg-amber-500 text-white' }
                 ],
-                heroTitle: '【BOOTH頒布】キュアアルカナシャドウ＆<br class="hidden sm:inline">キュアエクレール アクリルスタンド',
-                heroDesc: 'C109で頒布した台座付きアクリルフィギュア（約100×150mm）2種のBOOTH通販（自宅発送・少数）です。',
+                heroTitle: '【BOOTH頒布予定】キュアアルカナシャドウ＆<br class="hidden sm:inline">キュアエクレール アクリルスタンド',
+                heroDesc: 'C109で頒布した台座付きアクリルフィギュア（約100×150mm）2種のBOOTH通販（自宅発送）のお知らせです。開始時期は未定です。準備が整い次第、まずは2種セット（10個限定・お一人様1点まで）を先行頒布し、完売後または後日、単品を追加頒布予定です。',
                 priceLabel: '通販価格（送料別）',
                 priceValue: '¥1,800',
                 priceUnit: '/ 1種',
-                cdHeading: 'BOOTH在庫頒布 受付中',
-                cdSub: 'なくなり次第終了',
+                cdHeading: 'BOOTH自宅発送通販 お知らせ',
+                cdSub: '開始時期未定',
                 cdTarget: '',
-                cdEndedText: '在庫なくなり次第終了',
-                headerCtaLabel: 'BOOTHで見る',
+                cdEndedText: '開始時期未定（決まり次第お知らせします）',
+                headerCtaLabel: 'BOOTH予定',
                 headerCtaUrl: BOOTH_ITEM_URL,
-                mainCtaLabel: 'BOOTH商品ページへ移動する (外部サイト)',
-                mainCtaIcon: 'fa-solid fa-cart-shopping',
+                mainCtaLabel: 'BOOTHショップを見る（開始時期未定）',
+                mainCtaIcon: 'fa-solid fa-store',
                 mainCtaUrl: BOOTH_ITEM_URL,
                 specs: [
+                    { label: '開始時期', value: '未定（決まり次第お知らせします）', cls: 'text-amber-600' },
                     { label: '頒布方法', value: 'BOOTH（自宅発送）', cls: 'text-purple-700' },
                     { label: '価格', value: '各 1,800円（送料別）', cls: 'text-pink-600' },
-                    { label: 'ラインナップ', value: 'キュアアルカナシャドウ / キュアエクレール<br><span class="text-xs font-normal text-slate-500">全2種（各単品・台座付き）</span>' },
+                    { label: '頒布形態', value: '① 2種セット（先行頒布・10個限定）<br>② 単品2種（完売後または後日追加）<br><span class="text-xs font-normal text-slate-500">キュアアルカナシャドウ / キュアエクレール（台座付き）</span>' },
                     { label: 'サイズ', value: '約100mm × 150mm' },
-                    { label: '購入制限', value: 'お一人様 各3点まで', cls: 'text-amber-600' }
+                    { label: '購入制限', value: '2種セット：お一人様 1点まで<br>単品・アルカナ：お一人様 1点まで<br>単品・エクレール：制限なし（無制限）', cls: 'text-amber-600' }
                 ],
-                noticeHeading: 'ご注文時の注意事項',
+                noticeHeading: '通販についてのお知らせ・注意事項',
                 notices: [
-                    { type: 'check', text: 'イベント後の通販分は<strong>自宅発送</strong>となります。ご注文確定後、順次発送いたします。' },
-                    { type: 'check', text: '本商品は<strong>「台座付きアクリルフィギュア単品」</strong>です。同人誌・撮影用小物は付属しません。' },
-                    { type: 'warn', text: '少数のため、在庫がなくなり次第終了となります（再販・受注生産は未定です）。' }
+                    { type: 'warn', text: '<strong>開始時期未定：</strong>頒布開始日時は現在未定です。決まり次第、本ページおよびSNS等でお知らせいたします。' },
+                    { type: 'check', text: '<strong>先行頒布予定：</strong>まずは<strong>2種セット（10個限定・お一人様1点まで）</strong>をBOOTH自宅発送にて頒布予定です。' },
+                    { type: 'check', text: '<strong>後日単品追加予定：</strong>2種セット完売後または後日、単品を追加予定です（<strong>アルカナ：お一人様1点まで／エクレール：購入制限なし</strong>）。' },
+                    { type: 'check', text: '本商品は<strong>「台座付きアクリルフィギュア」</strong>です。同人誌・撮影用小物は付属しません。' }
                 ]
             },
             booth_order: {
@@ -433,7 +538,7 @@
                 ],
                 heroTitle: '【受注生産】キュアアルカナシャドウ＆<br class="hidden sm:inline">キュアエクレール アクリルスタンド',
                 heroDesc: 'イベント・在庫頒布でご好評いただいたアクリルスタンド2種の期間限定・受注予約ページです！お時間を頂戴しますが、期間内にお申し込みいただければ確実にお手元に届きます。',
-                priceLabel: '販売価格（送料別）',
+                priceLabel: '頒布価格（送料別）',
                 priceValue: '¥1,800',
                 priceUnit: '/ 1種',
                 cdHeading: '受注受付カウントダウン',
@@ -467,7 +572,9 @@
         const MODAL_IMAGES = [
             { src: 'img/cure_arcana_shadow_acsta.png', caption: 'キュアアルカナシャドウ 台座付きアクリルフィギュア（約100×150mm）', isSample: true },
             { src: 'img/cure_eclair_acsta.png', caption: 'キュアエクレール 台座付きアクリルフィギュア（約100×150mm）', isSample: true },
-            { src: 'dojin/turi_top_2.jpg', caption: 'C109新刊『東京トップオブリリーランド2』（B5 / 28P / 表紙フルカラー）', isSample: false }
+            { src: 'dojin/turi_top_2.jpg', caption: 'C109新刊『東京トップオブリリーランド2』（B5 / 28P / 表紙フルカラー）', isSample: false },
+            { src: 'img/poster_acrylicstand_pop.png', caption: 'アクリルスタンド ポスタービジュアル', isSample: true },
+            { src: 'img/20260920_1839db53_s.jpg', caption: 'アクリルスタンド イメージビジュアル', isSample: true }
         ];
 
         let currentModalIndex = 0;
@@ -604,6 +711,51 @@
             if (e.key === 'ArrowRight') nextModalImage();
             if (e.key === 'ArrowLeft') prevModalImage();
         });
+
+        // スマホ向け：モーダル内の左右スワイプで画像切替（ピンチズーム等は無視）
+        (function setupModalSwipe() {
+            const modal = document.getElementById('imageModal');
+            if (!modal) return;
+            let touchStartX = 0;
+            let touchStartY = 0;
+            let isSingleTouch = false;
+
+            modal.addEventListener('touchstart', (e) => {
+                if (modal.classList.contains('hidden')) return;
+                if (e.touches.length !== 1) {
+                    isSingleTouch = false;
+                    return;
+                }
+                isSingleTouch = true;
+                touchStartX = e.touches[0].clientX;
+                touchStartY = e.touches[0].clientY;
+            }, { passive: true });
+
+            modal.addEventListener('touchmove', (e) => {
+                if (e.touches.length !== 1) {
+                    isSingleTouch = false;
+                }
+            }, { passive: true });
+
+            modal.addEventListener('touchend', (e) => {
+                if (!isSingleTouch || modal.classList.contains('hidden') || e.changedTouches.length !== 1) {
+                    isSingleTouch = false;
+                    return;
+                }
+                const dx = e.changedTouches[0].clientX - touchStartX;
+                const dy = e.changedTouches[0].clientY - touchStartY;
+                isSingleTouch = false;
+
+                // 横移動が40px以上かつ縦移動より十分に大きい場合のみ切替
+                if (Math.abs(dx) >= 40 && Math.abs(dx) > Math.abs(dy) * 1.2) {
+                    if (dx < 0) {
+                        nextModalImage();
+                    } else {
+                        prevModalImage();
+                    }
+                }
+            }, { passive: true });
+        })();
 
         window.addEventListener('DOMContentLoaded', () => {
             applyMode(SALE_MODE);
